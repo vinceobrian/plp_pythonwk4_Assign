@@ -1,0 +1,10 @@
+Hello, this is a sample text file.
+It contains multiple lines of text.
+We can use this file to test our file handling program.
+The program should read this file, modify it, and create a new file.
+Let's see how it handles different content!
+This is line number six.
+And this is the seventh line.
+Finally, we have a few more lines to make it interesting.
+Line nine is here.
+Tenth line completes our sample file.
